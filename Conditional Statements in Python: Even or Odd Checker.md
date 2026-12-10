@@ -12,7 +12,18 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+```a = int(input())
 
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 ## Output
+Input:  8
+Output: EVEN
 
+Input:  13
+Output: ODD
 ## Result
+Thus, the Python program to check whether a given number is even or odd was written and executed successfully, and the output was verified.
