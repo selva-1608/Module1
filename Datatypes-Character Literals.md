@@ -13,7 +13,9 @@ print('T')
 print('a')
 ```
 ## Output
-T,
+```
+T
 a
+```
 ## Result
 Thus, the Python program to print the characters 'T' and 'a' using character literals was written and executed successfully, and the output was verified
